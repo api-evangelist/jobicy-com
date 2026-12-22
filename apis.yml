@@ -1,0 +1,27 @@
+aid: jobicy-com
+name: Jobicy Remote Jobs API
+description: 'Jobicy Remote Jobs API is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/jobicy-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-22'
+modified: '2026-12-22'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://jobicy.com
+- type: Documentation
+  url: https://jobicy.com/jobs-rss-feed
+x-submission-notes: Remote job listings public JSON API (no key) + MCP; OpenAPI on GitHub Jobicy/remote-jobs-api
+x-submission-probe: root 200, fake path 404, /api/jobs 200 JSON
